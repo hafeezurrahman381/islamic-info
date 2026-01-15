@@ -1,0 +1,108 @@
+
+.home-container {
+  background-color: #0B3D2E;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 120px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+/* LEFT SIDE */
+.home-left {
+  max-width: 550px;
+}
+
+.home-tagline {
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-bottom: 16px;
+}
+
+/* BIG HEADING */
+.home-title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 22px;
+}
+
+/* DESCRIPTION */
+.home-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: 0.85;
+  margin-bottom: 35px;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn-2 {
+  background-color: #FFC857;
+  color: #000;
+  border: none;
+  padding: 16px 45px;
+  font-size: 16px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.download-btn-2:hover {
+  background-color: #ffb703;
+  transform: translateY(-2px);
+}
+
+/* AVAILABLE SECTION */
+.available-section {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  opacity: 0.9;
+  margin-left: 20px;
+}
+
+.apple-icon {
+  font-size: 24px;
+}
+
+/* RIGHT SIDE IMAGE */
+.home-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-right img {
+  width: 420px;
+  max-width: 100%;
+  filter: drop-shadow(0px 15px 30px rgba(0,0,0,0.3));
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .home-title {
+    font-size: 48px;
+  }
+
+  .home-right img {
+    width: 300px;
+    margin-top: 40px;
+  }
+
+  .available-section {
+    justify-content: center;
+  }
+}
+

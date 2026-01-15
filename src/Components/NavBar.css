@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar {
+  position: sticky;          /* ✅ sticky navbar */
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  padding: 12px 40px;
+  background-color: #0B3D2E; 
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Logo ===== */
+.nav-logo {
+  margin-left: 30px;        /* ✅ logo left margin */
+}
+.nav-logo img {
+  height: 50px;
+}
+
+/* ===== Links (CENTER) ===== */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+  position: absolute;       /* ✅ center trick */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Links style */
+.nav-item {
+  position: relative;       /* underline ke liye */
+  text-decoration: none;
+  color: #F5F5F5;
+  font-size: 15px;
+  font-weight: 500;
+  padding-bottom: 5px;
+}
+
+/* Hover underline */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #C8A951;   /* Islam360 green */
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover::after,
+.nav-item.active::after {
+  width: 100%;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  color: #C8A951;
+}
+
+/* ===== Buttons ===== */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  margin-left: auto;       /* buttons right side */
+}
+
+.btn {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;     /* Islam360 rounded buttons */
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Support button */
+.support-btn {
+  background-color:#C8A951;
+  color: #0B3D2E;
+}
+
+.support-btn:hover {
+  background-color: #B8963E;
+}
+
+/* Download button */
+.download-btn {
+  background: transparent;
+  color: #FFFFFF;
+  border: 2px solid;
+  border-color: #B8963E;
+
+}
+
+
