@@ -1,0 +1,117 @@
+/* Container padding */
+.slider-wrapper {
+    padding: 80px 40px;
+    background-color: #ffffff;
+}
+
+/* Spacing between slides */
+.testimonial-card-container {
+    padding: 60px 20px 20px 20px;
+}
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #0b5d3b;          /* Islamic dark green */
+  margin: 40px 0 25px;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+}
+
+/* underline design */
+.section-title::after {
+  content: "";
+  width: 90px;
+  height: 4px;
+  background-color: #c8a951;  /* golden touch */
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 5px;
+}
+
+/* Card Styling */
+.testimonial-card {
+    background: #ffffff;
+    border-radius: 30px;
+    padding: 60px 25px 40px 25px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    border: 1px solid #f0f0f0;
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Circular Image on Top */
+.profile-img-box {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #8cc63f; /* Islam360 Green */
+    overflow: hidden;
+    background: #fff;
+    z-index: 2;
+}
+
+.profile-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text Formatting */
+.user-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #222;
+    margin: 10px 0 5px 0;
+}
+
+.user-title {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.quote-container {
+    text-align: left;
+    padding: 0 10px;
+}
+
+.testimonial-text {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+/* Quotes Style */
+.quote-icon {
+    font-size: 45px;
+    color: #8cc63f;
+    font-family: 'Georgia', serif;
+    display: block;
+    line-height: 1;
+}
+
+.quote-icon.bottom {
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* Slick Dots Customization */
+.slick-dots li button:before {
+    font-size: 12px;
+    color: #8cc63f !important;
+}
+
+.slick-dots {
+    bottom: -40px;
+}

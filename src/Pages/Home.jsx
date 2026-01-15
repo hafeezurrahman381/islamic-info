@@ -4,6 +4,8 @@ import quran from "../assets/quran.png";
 import "../Pages/Home.css";
 import DailyIslamic from "../Components/DailyIslamic";
 import IslamFeatures from "../Components/IslamFeatures";
+import TestimonialSlider from "../Components/TestimonialSlider";
+import Footer from "../Components/Footer";
 
 function Home() {
   return (
@@ -43,6 +45,8 @@ function Home() {
       </div>
        <DailyIslamic />
        <IslamFeatures />
+       <TestimonialSlider />
+       <Footer />
     </div>
   );
 }
